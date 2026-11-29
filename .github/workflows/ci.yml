@@ -41,4 +41,5 @@ jobs: #that make up a workflow run. Jobs are run in parallel by default, sequent
       run: dotnet build --no-restore
 
     - name: Test
-      run: dotnet test --no-build --verbosity normal
+      # Temporarily ignore MTP exit code 8 (no tests discovered) until first feature
+      run: dotnet test --no-build --verbosity normal --ignore-exit-code 8
