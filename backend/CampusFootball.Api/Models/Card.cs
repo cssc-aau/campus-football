@@ -14,7 +14,7 @@ public class Card : MatchEvent
 
 public enum CardType
 {
-    YellowCard, RedCard
+    Yellow, SecondYellow, DirectRed
 }
 
 public class CardConfiguration : IEntityTypeConfiguration<Card>
