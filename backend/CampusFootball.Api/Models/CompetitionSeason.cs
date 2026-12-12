@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 namespace CampusFootball.Api.Models;
 
 [PrimaryKey(nameof(CompetitionId), nameof(SeasonId))]
-public class CompetitionSeason
+internal class CompetitionSeason
 {
     public int CompetitionId { get; init; }
     public Competition? Competition { get; init; }

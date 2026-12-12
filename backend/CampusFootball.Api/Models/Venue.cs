@@ -1,6 +1,6 @@
 namespace CampusFootball.Api.Models;
 
-public class Venue
+internal class Venue
 {
     public int Id { get; init; }
     public required string Address { get; set; }

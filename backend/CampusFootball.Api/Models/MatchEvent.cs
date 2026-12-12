@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace CampusFootball.Api.Models;
 
-public abstract class MatchEvent
+internal abstract class MatchEvent
 {
     public int Id { get; init; }
 

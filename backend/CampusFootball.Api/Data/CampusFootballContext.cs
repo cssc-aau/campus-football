@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore.Metadata.Conventions;
 
 namespace CampusFootball.Api.Data;
 
-public class CampusFootballContext : DbContext
+internal class CampusFootballContext : DbContext
 {
     //Required public constructor st. configuration from AddDbContext is passed to the base constructor for DbContext. 
     public CampusFootballContext(DbContextOptions<CampusFootballContext> options)

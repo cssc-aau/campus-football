@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace CampusFootball.Api.Models;
 
-public class Card : MatchEvent
+internal class Card : MatchEvent
 {
     //Optional. Don't force teams to log / opposing team person may be unknown
     public int? ReceiverId { get; set; }
@@ -12,7 +12,7 @@ public class Card : MatchEvent
     public CardType Type { get; set; }
 }
 
-public enum CardType
+internal enum CardType
 {
     YellowCard, RedCard
 }

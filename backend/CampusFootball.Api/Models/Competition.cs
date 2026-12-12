@@ -1,6 +1,6 @@
 namespace CampusFootball.Api.Models;
 
-public class Competition
+internal class Competition
 {
     public int Id { get; init; }
     public required string Name { get; set; }
