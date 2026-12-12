@@ -29,7 +29,7 @@ public class Match
     public ICollection<MatchEvent> Events { get; } = [];
 }
 
-public class MatchConfiguration : IEntityTypeConfiguration<Match>
+internal class MatchConfiguration : IEntityTypeConfiguration<Match>
 {
     public void Configure(EntityTypeBuilder<Match> builder)
     {

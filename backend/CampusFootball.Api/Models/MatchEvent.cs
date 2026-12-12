@@ -18,7 +18,7 @@ public abstract class MatchEvent
     public int? Minute { get; set; }
 }
 
-public class MatchEventConfiguration : IEntityTypeConfiguration<MatchEvent>
+internal class MatchEventConfiguration : IEntityTypeConfiguration<MatchEvent>
 {
     public void Configure(EntityTypeBuilder<MatchEvent> builder)
     {

@@ -22,7 +22,7 @@ public class Player : TeamRole { }
 public class Coach : TeamRole { }
 public class Leader : TeamRole { }
 
-public class TeamRoleConfiguration : IEntityTypeConfiguration<TeamRole>
+internal class TeamRoleConfiguration : IEntityTypeConfiguration<TeamRole>
 {
     public void Configure(EntityTypeBuilder<TeamRole> builder)
     {

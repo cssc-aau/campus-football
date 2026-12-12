@@ -17,7 +17,7 @@ public enum CardType
     YellowCard, RedCard
 }
 
-public class CardConfiguration : IEntityTypeConfiguration<Card>
+internal class CardConfiguration : IEntityTypeConfiguration<Card>
 {
     public void Configure(EntityTypeBuilder<Card> builder)
     {
