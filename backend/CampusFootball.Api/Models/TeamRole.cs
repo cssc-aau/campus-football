@@ -12,7 +12,10 @@ public abstract class TeamRole
     public int TeamId { get; init; }
     public virtual Team Team { get; init; }
 
+    public int FromSeasonId { get; init; }
     public Season FromSeason { get; init; }
+
+    public int? ToSeasonId { get; set; }
     public Season? ToSeason { get; set; }
 }
 public class Player : TeamRole { }
