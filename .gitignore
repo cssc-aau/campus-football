@@ -6,6 +6,12 @@
 # dotenv files
 .env
 
+# Per-developer agent state and installed skill manifests.
+# Keep shared repository instructions and agent configuration trackable.
+**/.agents/
+**/skills-lock.json
+**/.claude/settings.local.json
+
 # User-specific files
 *.rsuser
 *.suo
@@ -128,6 +134,8 @@ ipch/
 
 # Visual Studio Trace Files
 *.e2e
+# but not directories ending in .e2e
+!*.e2e/
 
 # TFS 2012 Local Workspace
 $tf/
@@ -391,6 +399,9 @@ FodyWeavers.xsd
 !.vscode/launch.json
 !.vscode/extensions.json
 *.code-workspace
+
+# Official VS Code C# Dev Kit Extension exclusion
+*.lscache
 
 # Local History for Visual Studio Code
 .history/
