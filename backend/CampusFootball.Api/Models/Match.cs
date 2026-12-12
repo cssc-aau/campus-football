@@ -19,11 +19,11 @@ internal class Match
     public int SeasonId { get; init; }
     public CompetitionSeason? CompetitionSeason { get; init; }
 
-    public DateTime KickOff { get; set; }
+    public DateTime KickOff { get; private set; }
 
     //Modelling, exact pitch?
-    public int VenueId { get; set; }
-    public Venue? Venue { get; set; }
+    public int VenueId { get; private set; }
+    public Venue? Venue { get; private set; }
 
     //To do: research ordering, possibly solved by using List?
     public ICollection<MatchEvent> Events { get; } = [];

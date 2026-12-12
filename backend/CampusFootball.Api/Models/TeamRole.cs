@@ -15,8 +15,8 @@ internal abstract class TeamRole
     public int FromSeasonId { get; init; }
     public Season? FromSeason { get; init; }
 
-    public int? ToSeasonId { get; set; }
-    public Season? ToSeason { get; set; }
+    public int? ToSeasonId { get; private set; }
+    public Season? ToSeason { get; private set; }
 }
 internal class Player : TeamRole { }
 internal class Coach : TeamRole { }

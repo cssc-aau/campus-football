@@ -15,7 +15,7 @@ internal abstract class MatchEvent
     public int TeamId { get; init; }
     public Team? Team { get; init; }
 
-    public int? Minute { get; set; }
+    public int? Minute { get; private set; }
 }
 
 internal class MatchEventConfiguration : IEntityTypeConfiguration<MatchEvent>
