@@ -9,11 +9,11 @@ public abstract class MatchEvent
 
     //The match it occurred in
     public int MatchId { get; init; }
-    public Match Match { get; init; }
+    public Match? Match { get; init; }
 
     //Required since Player is optional, must know what team the event belongs to
     public int TeamId { get; init; }
-    public Team Team { get; init; }
+    public Team? Team { get; init; }
 
     public int? Minute { get; set; }
 }

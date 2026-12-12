@@ -7,13 +7,13 @@ public abstract class TeamRole
 {
     public int Id { get; init; }
     public int PersonId { get; init; }
-    public Person Person { get; init; }
+    public Person? Person { get; init; }
 
     public int TeamId { get; init; }
-    public virtual Team Team { get; init; }
+    public virtual Team? Team { get; init; }
 
     public int FromSeasonId { get; init; }
-    public Season FromSeason { get; init; }
+    public Season? FromSeason { get; init; }
 
     public int? ToSeasonId { get; set; }
     public Season? ToSeason { get; set; }
