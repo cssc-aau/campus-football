@@ -3,21 +3,21 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace CampusFootball.Api.Models;
 
-public class Card : MatchEvent
+internal class Card : MatchEvent
 {
     //Optional. Don't force teams to log / opposing team person may be unknown
-    public int? ReceiverId { get; set; }
+    public int? ReceiverId { get; private set; }
     // Coach/Leader can receive cards
-    public TeamRole? Receiver { get; set; }
-    public CardType Type { get; set; }
+    public TeamRole? Receiver { get; private set; }
+    public CardType Type { get; private set; }
 }
 
-public enum CardType
+internal enum CardType
 {
     YellowCard, RedCard
 }
 
-public class CardConfiguration : IEntityTypeConfiguration<Card>
+internal class CardConfiguration : IEntityTypeConfiguration<Card>
 {
     public void Configure(EntityTypeBuilder<Card> builder)
     {

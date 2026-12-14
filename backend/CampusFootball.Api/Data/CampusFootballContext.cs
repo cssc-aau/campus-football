@@ -4,33 +4,33 @@ using Microsoft.EntityFrameworkCore.Metadata.Conventions;
 
 namespace CampusFootball.Api.Data;
 
-public class CampusFootballContext : DbContext
+internal sealed class CampusFootballContext : DbContext
 {
     //Required public constructor st. configuration from AddDbContext is passed to the base constructor for DbContext. 
     public CampusFootballContext(DbContextOptions<CampusFootballContext> options)
       : base(options) { }
 
     //Seasons & Competitions
-    public DbSet<Season> Seasons { get; set; }
-    public DbSet<Competition> Competitions { get; set; }
-    public DbSet<CompetitionSeason> CompetitionSeasons { get; set; } //Explicit DbSet needed or queried via navigational properties?
+    internal DbSet<Season> Seasons => Set<Season>();
+    internal DbSet<Competition> Competitions => Set<Competition>();
+    internal DbSet<CompetitionSeason> CompetitionSeasons => Set<CompetitionSeason>();
 
     //Matches
-    public DbSet<Match> Matches { get; set; }
-    public DbSet<MatchEvent> MatchEvents => Set<MatchEvent>();
-    public DbSet<Goal> Goals => Set<Goal>();
-    public DbSet<Card> Cards => Set<Card>();
+    internal DbSet<Match> Matches => Set<Match>();
+    internal DbSet<MatchEvent> MatchEvents => Set<MatchEvent>();
+    internal DbSet<Goal> Goals => Set<Goal>();
+    internal DbSet<Card> Cards => Set<Card>();
 
-    public DbSet<Venue> Venues { get; set; }
+    internal DbSet<Venue> Venues => Set<Venue>();
 
-    //Teams & Roles. Person explicit DbSet?
-    public DbSet<Team> Teams { get; set; }
-    public DbSet<TeamRole> TeamRoles => Set<TeamRole>();
-    public DbSet<Player> Players => Set<Player>();
-    public DbSet<Coach> Coaches => Set<Coach>();
-    public DbSet<Leader> Leaders => Set<Leader>();
+    //Teams & Roles
+    internal DbSet<Team> Teams => Set<Team>();
+    internal DbSet<TeamRole> TeamRoles => Set<TeamRole>();
+    internal DbSet<Player> Players => Set<Player>();
+    internal DbSet<Coach> Coaches => Set<Coach>();
+    internal DbSet<Leader> Leaders => Set<Leader>();
 
-    public DbSet<Institution> Institutions { get; set; }
+    internal DbSet<Institution> Institutions => Set<Institution>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

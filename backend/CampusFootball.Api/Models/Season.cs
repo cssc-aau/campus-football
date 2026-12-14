@@ -1,6 +1,6 @@
 namespace CampusFootball.Api.Models;
 
-public class Season
+internal class Season
 {
     public int Id { get; init; }
 

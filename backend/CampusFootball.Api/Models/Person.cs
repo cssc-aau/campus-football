@@ -1,9 +1,9 @@
 namespace CampusFootball.Api.Models;
 
-public class Person
+internal class Person
 {
     public int Id { get; init; }
-    public string FirstName { get; set; }
-    public string LastName { get; set; }
+    public required string FirstName { get; set; }
+    public required string LastName { get; set; }
     public ICollection<TeamRole> TeamRoles { get; } = [];
 }

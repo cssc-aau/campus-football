@@ -3,23 +3,26 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace CampusFootball.Api.Models;
 
-public abstract class TeamRole
+internal abstract class TeamRole
 {
     public int Id { get; init; }
     public int PersonId { get; init; }
-    public Person Person { get; init; }
+    public Person? Person { get; init; }
 
     public int TeamId { get; init; }
-    public virtual Team Team { get; init; }
+    public Team? Team { get; init; }
 
-    public Season FromSeason { get; init; }
-    public Season? ToSeason { get; set; }
+    public int FromSeasonId { get; init; }
+    public Season? FromSeason { get; init; }
+
+    public int? ToSeasonId { get; private set; }
+    public Season? ToSeason { get; private set; }
 }
-public class Player : TeamRole { }
-public class Coach : TeamRole { }
-public class Leader : TeamRole { }
+internal class Player : TeamRole { }
+internal class Coach : TeamRole { }
+internal class Leader : TeamRole { }
 
-public class TeamRoleConfiguration : IEntityTypeConfiguration<TeamRole>
+internal class TeamRoleConfiguration : IEntityTypeConfiguration<TeamRole>
 {
     public void Configure(EntityTypeBuilder<TeamRole> builder)
     {

@@ -16,4 +16,8 @@
     <PackageReference Include="Scalar.AspNetCore" Version="3.2.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <InternalsVisibleTo Include="CampusFootball.Api.Tests" />
+  </ItemGroup>
+
 </Project>

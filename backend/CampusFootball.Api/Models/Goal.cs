@@ -1,12 +1,12 @@
 namespace CampusFootball.Api.Models;
 
-public class Goal : MatchEvent
+internal class Goal : MatchEvent
 {
     //Optional. Don't force teams to log / opposing team player may be unknown
-    public int? ScorerId { get; set; }
-    public Player? Scorer { get; set; }
+    public int? ScorerId { get; private set; }
+    public Player? Scorer { get; private set; }
 
     //Goal may not have assister
-    public int? AssisterId { get; set; }
-    public Player? Assister { get; set; }
+    public int? AssisterId { get; private set; }
+    public Player? Assister { get; private set; }
 }
